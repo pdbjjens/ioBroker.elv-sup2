@@ -8,6 +8,7 @@
 // you need to create an adapter
 const utils = require('@iobroker/adapter-core');
 const Sup = require('./lib/sup.js');
+const { registerUsedResource } = require('./lib/usedResources.js');
 const { Queue } = require('async-await-queue');
 
 // Load your modules here, e.g.:
@@ -239,6 +240,10 @@ class ElvSup2 extends utils.Adapter {
             sup.once('ready', () => {
                 this.setState('info.connection', true, true);
                 this.log.info(`SUP connected: ${JSON.stringify(options)}`);
+                registerUsedResource(this, 'serialPort', {
+                    port: options.serialport,
+                    baudRate: options.baudrate,
+                }).catch(() => {});
                 resolve(true);
             });
 

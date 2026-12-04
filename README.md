@@ -24,6 +24,10 @@ The format should be e.g.: /dev/ttyUSBx on Linux- or COMx on Windows-based ioBro
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+* (@GermanBluefox) The used serial port is reported to js-controller 8, which warns when a port is used twice
+
 ### 0.3.0 (2026-09-18) - 2026H2 maintenance release
 
 * (copilot) Adapter requires node.js >= 22 now
