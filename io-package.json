@@ -139,6 +139,7 @@
     "readme": "https://github.com/pdbjjens/ioBroker.elv-sup2/blob/master/README.md",
     "loglevel": "info",
     "mode": "daemon",
+    "declareUsedResources": true,
     "type": "multimedia",
     "compact": true,
     "connectionType": "local",
